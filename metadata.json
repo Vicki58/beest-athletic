@@ -1,0 +1,6 @@
+{
+  "name": "Beest Athletic",
+  "description": "Premium digital storefront and custom jersey builder for Beest Athletic, Kenya's leading high-performance sportswear and league jersey manufacturer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
